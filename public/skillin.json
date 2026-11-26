@@ -1,0 +1,9 @@
+{
+  "name": "Pip's English Den",
+  "brief": "A playful English game for kids aged 6 to 9 who speak Hebrew. Pip the fox teaches simple animal words through short picture, sentence and question games, with Hebrew hints when needed. Kids earn stars and stickers, and Pip gets new outfits as they play.",
+  "pages": [
+    { "name": "Home", "path": "/" },
+    { "name": "Play", "path": "/#/play" },
+    { "name": "Sticker book", "path": "/#/stickers" }
+  ]
+}
